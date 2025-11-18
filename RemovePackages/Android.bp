@@ -22,6 +22,7 @@ cc_prebuilt_binary {
 	"SafetyHubSuwPrebuilt",
 	"Matlog",
 	"Twelve",
+	"SafetyHubPrebuilt",
      ],
      strip: {
          none: true,
