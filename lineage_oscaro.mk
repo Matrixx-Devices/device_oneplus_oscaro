@@ -19,10 +19,8 @@ $(call inherit-product, $(LOCAL_PATH)/device.mk)
 MATRIXX_BUILD_TYPE := Official
 WITH_GMS := true
 TARGET_ENABLE_BLUR := true
-TARGET_SUPPORTS_GOOGLE_RECORDER := false
-TARGET_INCLUDE_STOCK_ARCORE := false
-TARGET_INCLUDE_STOCK_AICORE := false
 WITH_GMS_COMMS_SUITE := false
+WITH_QS := true
 
 # Device identifier. This must come after all inclusions.
 PRODUCT_NAME := lineage_oscaro
